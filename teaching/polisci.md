@@ -111,6 +111,13 @@ Political Science Readings & Resources
 ## 第6回：政策過程・執政制度・政官関係（教科書第5章）
 ### 参考資料
 
+[伊藤光利・田中愛治・真渕勝著（2000）『政治過程論』有斐閣アルマ](https://www.yuhikaku.co.jp/book/b10185488.html)
+
+[上神貴佳・三浦まり編（2023）『日本政治の第一歩［新版］』有斐閣ストゥディア](https://www.yuhikaku.co.jp/book/b10189938.html)
+
+[秋吉貴雄・伊藤修一郎・北山俊哉著（2020）『公共政策学の基礎［第3版］』有斐閣ストゥディア](https://www.yuhikaku.co.jp/book/b10189532.html)
+
+[川人貞史（2015）『議院内閣制（シリーズ日本の政治1）』東京大学出版会](https://www.utp.or.jp/book/b306991.html)
 
 ---
 ## 第7回：メディアと政治（教科書第1章）
