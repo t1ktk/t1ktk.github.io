@@ -9,14 +9,13 @@ Political Science Readings & Resources
 
 ## 第1回：政治学の視角
 ### 参考資料
-#### 書籍
+
 [久米郁男著（2025）『原因を推論する 新版；政治分析方法論のすゝめ 量的方法と質的方法』有斐閣](https://www.yuhikaku.co.jp/book/b10190241.html)
 
 [伊藤光利著（2009）『ポリティカル・サイエンス事始め 第3版』有斐閣](https://www.yuhikaku.co.jp/book/b10187408.html)
 
 [松林哲也著（2021）『政治学と因果推論：比較から見える政治と社会』岩波書店](https://www.iwanami.co.jp/book/b593231.html)
 
-#### 論文等
 [Song Jaehyun・秦正樹（2020）「オンライン・サーベイ実験の方法」_理論と方法_ 35巻1号92-108頁](https://www.jstage.jst.go.jp/article/ojjams/35/1/35_92/_article/-char/ja)
 
 [粕谷祐子（2018）「政治学における「因果推論革命」の進行」_アジ研ワールド・トレンド_　269巻70-71頁](https://ir.ide.go.jp/record/50220/files/ZWT201803_034.pdf)
@@ -24,7 +23,7 @@ Political Science Readings & Resources
 ---
 ## 第2回：デモクラシーの理論（教科書第6章）
 ### 参考資料
-#### 書籍
+
 [川崎修・杉田敦編（2023）『現代政治理論 新版補訂版』有斐閣](https://www.yuhikaku.co.jp/book/b10190047.html) ※とくに第1章・第2章・第6章・第10章。
 
 [宇野重規（2020）『民主主義とは何か』講談社現代新書](https://bookclub.kodansha.co.jp/product?item=0000324372)
@@ -37,16 +36,14 @@ Political Science Readings & Resources
 
 [山口晃人（2025）『エレクトクラシー・エピストクラシー・ロトクラシー：代表制デモクラシーを再考する』名古屋大学出版会](https://www.unp.or.jp/ISBN/ISBN978-4-8158-1217-1.html)※
 
-#### 論文
 [内田智（2019）「現代デモクラシー論における熟議の認知的価値：政治における「理由付け」の機能とその意義をめぐる再検討」『政治思想研究』19巻1号270-302頁。](https://doi.org/10.11326/jjpt.19.0_270)
 
-#### 記事
 [東大新聞オンライン「「選挙に」ではなく「くじに」当選　政治家がランダムに選ばれる社会を考える」2020年11月11日](https://www.todaishimbun.org/lotcracy20201111/)
 
 ---
 ## 第3回：政治体制（教科書第10章）
 ### 参考資料
-#### 書籍
+
 [山口定（1989）『現代政治学叢書3 政治体制』東京大学出版会](https://www.utp.or.jp/book/b300062.html)
 
 [建林正彦・曽我謙吾・待鳥聡史（2008）『比較政治制度論』有斐閣アルマ](https://www.yuhikaku.co.jp/book/b10187349.html)
@@ -59,7 +56,6 @@ Political Science Readings & Resources
 
 [東島雅昌（近刊）『権威主義とは何か：独裁者の歴史と戦略、民主主義の岐路』中公新書](https://www.hanmoto.com/bd/isbn/9784121029355)
 
-### Webサイト
 [Freedom House（2026）"Freedom Map" ](https://freedomhouse.org/explore-the-map?type=fiw&year=2026)
 
 ---
