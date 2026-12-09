@@ -176,7 +176,10 @@ h1 {
 
 /* ボタンエリア */
 .links {
-    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
     margin-top: 1.5rem;
 }
 
@@ -186,7 +189,6 @@ h1 {
     color: #ffffff;
     padding: 6px 16px;
     border-radius: 4px;
-    margin-right: 8px;
     font-weight: 600;
     font-size: 0.8rem;
     letter-spacing: 0.04em;
@@ -316,6 +318,20 @@ h1 {
     text-decoration: underline;
 }
 
+/* スマホでボタンを1行に収める */
+@media (max-width: 480px) {
+    .links {
+        gap: 6px;
+    }
+    .button {
+        padding: 6px 10px;
+        letter-spacing: 0.02em;
+    }
+    .scholar {
+        padding: 4px 8px;
+    }
+}
+    
 /* パソコン表示時のレイアウト */
 @media (min-width: 820px) {
     body {
