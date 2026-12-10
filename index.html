@@ -179,38 +179,56 @@ h1 {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    align-items: center;
     gap: 8px;
     margin-top: 1.5rem;
 }
 
 .button {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 40px;
+    box-sizing: border-box;
+    padding: 0 14px;
+    background: #ffffff;
+    border: 1px solid #a0acb6;
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1;
     text-decoration: none;
-    color: #ffffff;
-    padding: 6px 16px;
-    border-radius: 4px;
-    font-weight: 600;
-    font-size: 0.8rem;
-    letter-spacing: 0.04em;
     white-space: nowrap;
+    transition: background-color .15s;
 }
 
+.button:hover {
+    background: #f4f6f9;
+}
+
+/* researchmap は公式バナー画像を使う */
 .researchmap {
-    background-color: #0099FF;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.researchmap img {
+    display: block;
 }
 
 .orcid {
-    background-color: #a6ce39;
+    color: #5a7a14;
+}
+
+.scholar {
+    color: #1a56c4;
+}
+
+.scholar .g {
+    color: #4285f4;
+    font-size: 1.1rem;
 }
     
-.scholar {
-    color: #3c4043;
-    border: 2px solid transparent;
-    padding: 4px 14px; 
-    background:
-        linear-gradient(#ffffff, #ffffff) padding-box,
-        linear-gradient(90deg, #4285F4, #EA4335, #FBBC05, #34A853) border-box;
-}
 
 /* 本文エリア */
 .bio {
@@ -318,17 +336,30 @@ h1 {
     text-decoration: underline;
 }
 
-/* スマホでボタンを1行に収める */
+/* スマホでボタンを小さくして1行に収める */
 @media (max-width: 480px) {
     .links {
         gap: 6px;
     }
     .button {
-        padding: 6px 10px;
-        letter-spacing: 0.02em;
+        height: 32px;
+        padding: 0 8px;
+        gap: 5px;
+        font-size: 0.78rem;
     }
-    .scholar {
-        padding: 4px 8px;
+    .button img {
+        width: 16px;
+        height: 16px;
+    }
+    .researchmap {
+        padding: 0;
+    }
+    .researchmap img {
+        width: 104px;
+        height: 32px;
+    }
+    .scholar .g {
+        font-size: 0.95rem;
     }
 }
     
@@ -407,28 +438,26 @@ h1 {
 <div class="container">
     <div class="main-content">
         <div class="links">
-            <a href="https://researchmap.jp/kojitakatsuka"
-               class="button researchmap"
-               target="_blank"
-               rel="noopener noreferrer">
-               researchmap
-            </a>
+   <a href='https://researchmap.jp/kojitakatsuka' class='button researchmap' 
+       target='_blank' rel='noopener noreferrer'><img title='researchmap' 
+       alt='researchmap' src='https://researchmap.jp/outline/img/researchmap130.gif' />
+   </a>
 
-            <a href="https://orcid.org/0009-0003-4544-4537"
-               class="button orcid"
-               target="_blank"
-               rel="noopener noreferrer">
-               ORCID
-            </a>
+    <a href="https://orcid.org/0009-0003-4544-4537"
+       class="button orcid"
+       target="_blank"
+       rel="noopener noreferrer">
+       <img src="https://orcid.org/assets/vectors/orcid.logo.icon.svg" alt="" width="20" height="20">ORCID
+    </a>
 
-            <a href="https://scholar.google.com/citations?hl=ja&user=2UOZAdwAAAAJ"
-               class="button scholar"
-               target="_blank"
-               rel="noopener noreferrer">
-               Google Scholar
-            </a>
+    <a href="https://scholar.google.com/citations?hl=ja&user=2UOZAdwAAAAJ"
+       class="button scholar"
+       target="_blank"
+       rel="noopener noreferrer">
+       <span class="g" aria-hidden="true">G</span>Google Scholar
+    </a>
+    </div>
 
-        </div>
 
         <div class="bio">
             <p class="japanese">
